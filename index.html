@@ -37,7 +37,7 @@ var GAMES = {
     android: "https://play.google.com/store/apps/details?id=com.funnyballgames.breakshift"
   }
 };
-var DEFAULT_GAME = "bubbly"; // where the plain link (no ?g=) sends phones
+var DEFAULT_GAME = "breakshift"; // only used to highlight/validate; the plain link no longer redirects
 
 var ua = navigator.userAgent || "";
 var isIOS = /iPhone|iPad|iPod/i.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
@@ -59,7 +59,8 @@ function track(url) {
     return url + "&referrer=" + encodeURIComponent("utm_source=" + src + "&utm_medium=social&utm_campaign=entertainer_games");
   return url;
 }
-var target = track(isIOS ? game.ios : isAndroid ? game.android : null);
+// Only a link with ?g=<game> jumps straight to a store; the plain link (profiles) shows the list of all games.
+var target = params.has("g") ? track(isIOS ? game.ios : isAndroid ? game.android : null) : null;
 if (target) location.replace(target);
 </script>
 <style>
