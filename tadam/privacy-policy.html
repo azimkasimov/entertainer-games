@@ -21,12 +21,13 @@
 <body>
 <main><div class="card">
 <h1>Tadam – Privacy Policy</h1>
-<p class="updated">Last updated: 25 November 2026</p>
+<p class="updated">Last updated: 7 December 2026</p>
 
 <p class="summary"><strong>In short:</strong> Tadam is a collection of puzzle and multiplayer games. It has no accounts, no chat and no
 contact details. It is free and shows short ads between levels; buying Remove Ads turns them off. We use Google Firebase for
-anonymous gameplay statistics, crash reports and online play, and Tenjin to learn which ad campaign brought an install.
-Your progress is saved on your device. Purchases are handled by Google Play or the Apple App Store.</p>
+anonymous gameplay statistics, crash reports and online play. Outside the EU, EEA, UK and Switzerland we also use Tenjin to learn
+which ad campaign brought an install; on iPhone and iPad it gets your advertising ID only if you allow tracking. We do not sell
+personal data. Your progress is saved on your device. Purchases are handled by Google Play or the Apple App Store.</p>
 
 <h2>Who we are</h2>
 <p>Tadam is made by FunnyBall Games ("we"). Contact: <a href="mailto:write2kasimov@gmail.com">write2kasimov@gmail.com</a>
@@ -51,16 +52,26 @@ we see totals and trends. Analytics data is kept for at most 14 months.</p>
 operating system and app version, and a random installation ID. It is used only to fix bugs and kept for 90 days.</p>
 
 <h2>Online play (Firebase Authentication and Realtime Database)</h2>
-<p>When you choose <em>Online</em> in a game (currently Gravity), the app signs in anonymously with Firebase Authentication: this creates
+<p>When you choose <em>Online</em> in a game (currently 4 in a Row), the app signs in anonymously with Firebase Authentication: this creates
 a random user ID, with no name or email. The game room stores that ID, the 5-letter room code, the moves you play, whether you are
 connected, and when the room was created. Only you and the friend you invite with the code can take part in the room. Rooms
 contain no personal information and are deleted after the game, at the latest after 30 days.</p>
 
 <h2>Install attribution (Tenjin)</h2>
-<p>To learn which advertising campaign (for example on AppLovin) led to an install, the app uses Tenjin. On first launch and when you
-open the app, Tenjin receives your device's advertising ID (on Android; on iOS only if you allow tracking, otherwise none), the app
-version, device type, IP address and the install source, and, once ads or purchases happen, their revenue. It is used only to
-measure our own campaigns. You can reset or delete your advertising ID in your phone's settings at any time.</p>
+<p>To learn which advertising campaign (for example on AppLovin) led to an install, the app uses Tenjin, a measurement service
+working for us. Tadam is for players aged 13 and over, and Tenjin is used only outside the EU, EEA, UK and Switzerland.</p>
+<ul>
+  <li><strong>iPhone and iPad:</strong> after your first finished level or match, the app shows Apple's App Tracking Transparency
+  question once. If you allow tracking, Tenjin receives your device's advertising ID (IDFA); if you don't, it receives no advertising ID.</li>
+  <li><strong>Android:</strong> Tenjin receives your device's advertising ID.</li>
+  <li><strong>EU, EEA, UK and Switzerland:</strong> the app checks the device's time zone (and on Android the country of the mobile
+  network) and then never shows the tracking question and never starts Tenjin.</li>
+</ul>
+<p>When you open the app, Tenjin also receives the app version, device type, IP address and the install source. It is used only to
+measure our own campaigns, and we do not sell personal data. You can change your choice at any time: on iPhone and iPad in
+Settings &gt; Privacy &amp; Security &gt; Tracking; on Android by resetting or deleting your advertising ID in your phone's settings
+(Settings &gt; Google &gt; Ads, or Settings &gt; Privacy &gt; Ads). Tenjin processes the data under its
+<a href="https://tenjin.com/privacy/">privacy policy</a>.</p>
 
 <h2>Ads (Unity LevelPlay with ironSource, Unity Ads and AppLovin)</h2>
 <p>Tadam is free and paid for by short ads between levels (from level 5, at least two minutes apart, never during a 2-player match).
